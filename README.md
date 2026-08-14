@@ -53,9 +53,7 @@ mkdir -p output
 
 Le fichier `opendata_irve.csv` doit être téléchargé depuis data.gouv.fr.
 
-https://www.data.gouv.fr/datasets/base-nationale-des-points-de-recharge-pour-vehicules-electriques-en-france-irve
-
-```
+<https://www.data.gouv.fr/datasets/base-nationale-des-points-de-recharge-pour-vehicules-electriques-en-france-irve>
 
 Pour télécharger le fichier avec curl:
 
@@ -65,8 +63,6 @@ curl -L https://www.data.gouv.fr/api/1/datasets/r/4ca78c71-4ea4-475d-bd3a-d4aef8
 
 L'URL peut changer si le jeu de données est mis à jour. Vérifiez régulièrement la page du jeu de données pour obtenir l'URL la plus récente.
 
-
 ### Exécuter le retraitement
 
 `python group_opendata_by_station.py`
-
