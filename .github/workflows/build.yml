@@ -28,7 +28,7 @@ jobs:
         xsv --version
         mkdir output
         cp README.md output/README.md
-        wget https://www.data.gouv.fr/fr/datasets/r/2729b192-40ab-4454-904d-735084dca3a3 --no-verbose --output-document=opendata_irve.csv 2>&1
+        wget https://www.data.gouv.fr/api/1/datasets/r/4ca78c71-4ea4-475d-bd3a-d4aef88f7bf8 --no-verbose --output-document=opendata_irve.csv 2>&1
         python group_opendata_by_station.py
         #fail if less than 2 lines
         test `cat output/opendata_stations.csv | xsv count` -ge 2
